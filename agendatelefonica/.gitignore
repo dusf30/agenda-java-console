@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Compilação
+out/
+target/
+
+# Arquivos do sistema
+.DS_Store
+
+# Logs
+*.log
